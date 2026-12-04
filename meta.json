@@ -1,0 +1,31 @@
+{
+ "id": "w076",
+ "repo": "kojokaicho",
+ "repository": "https://github.com/boku-kai/kojokaicho",
+ "title": "光定戒牒",
+ "writer": "嵯峨天皇",
+ "script": "楷書・行書",
+ "era": "平安初期",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:K%C5%8Dj%C5%8Dkaich%C5%8D.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/6/65/K%C5%8Dj%C5%8Dkaich%C5%8D.jpg",
+   "width": 1000,
+   "height": 316,
+   "license": "Public domain",
+   "artist": "Emperor Saga",
+   "credit": "[1]",
+   "description": "Saga tennō shinkan kōjōkaichō (嵯峨天皇宸翰光定戒牒). Letter in the emperor's own handwriting to the priest Kōjō (光定?), after his vow to follow the precepts, certifying that Kōjō had undergone the rite known as Bosatsu-kai. Handscroll, ink on paper, 37.0 cm × 148.0 cm (14.6 in × 58.3 in) located at Enryaku-ji",
+   "date": "0823-05-23"
+  }
+ ],
+ "books": []
+}
